@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کریپتو ویجت</string>
+    <string name="widget_name">قیمت کریپتو</string>
+    <string name="widget_description">قیمت لحظه‌ای کوین‌های انتخابی — به‌روزرسانی هر ۳۰ دقیقه</string>
+    <string name="save">ذخیره و به‌روزرسانی</string>
+    <string name="coins_hint">شناسه کوین‌ها با کاما، مثلاً:\nbitcoin, ethereum, solana, tether</string>
+    <string name="refresh_now">به‌روزرسانی الان</string>
+    <string name="loading">…</string>
+    <string name="error">خطا</string>
+</resources>
