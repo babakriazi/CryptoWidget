@@ -15,8 +15,8 @@ object WidgetUpdater {
         val ids = mgr.getAppWidgetIds(
             ComponentName(context, CryptoWidgetProvider::class.java)
         )
-        val text: String
-        val time: String
+        var text: String
+        var time: String
         try {
             val coins = Prefs.getCoins(context)
             val prices = PriceRepository.fetchUsdPrices(coins)
@@ -27,7 +27,9 @@ object WidgetUpdater {
             text = Prefs.getLastText(context).ifBlank { "خطا: ${e.message?.take(40)}" }
             time = Prefs.getLastTime(context)
             if (text == "—") {
-                Prefs.setLastDisplay(context, "خطا در دریافت", "--")
+                text = "خطا در دریافت"
+                time = "--"
+                Prefs.setLastDisplay(context, text, time)
             }
         }
         if (ids.isEmpty()) return
